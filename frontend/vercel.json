@@ -2,7 +2,8 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://benchlog-43a3.onrender.com"
+      "destination": "https://onrender.com*"
     }
   ]
 }
+
