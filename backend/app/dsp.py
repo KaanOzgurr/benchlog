@@ -2,7 +2,7 @@ from dataclasses import dataclass
 
 import numpy as np
 
-N = 4096  # FFT length (number of samples per capture)
+N = 4096  
 
 
 @dataclass
